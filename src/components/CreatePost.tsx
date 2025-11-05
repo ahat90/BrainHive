@@ -41,7 +41,7 @@ function CreatePost() {
   };
 
   return (
-    <Card className="mb-6">
+    <Card className="mb-6 ">
       <CardContent className="pt-6">
         <div className="space-y-4">
           <div className="flex space-x-4">
@@ -76,7 +76,7 @@ function CreatePost() {
                 type="button"
                 variant="ghost"
                 size="sm"
-                className="text-muted-foreground hover:text-primary"
+                className="text-muted-foreground hover:text-primary border border-red-800 rounded-xl"
                 onClick={() => setShowImageUpload(!showImageUpload)}
                 disabled={isPosting}
               >
@@ -85,7 +85,7 @@ function CreatePost() {
               </Button>
             </div>
             <Button
-              className="flex items-center"
+              className="flex items-center border border-red-800 rounded-xl"
               onClick={handleSubmit}
               disabled={(!content.trim() && !imageUrl) || isPosting}
             >

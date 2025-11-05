@@ -3,6 +3,7 @@ import DesktopNavbar from "./DesktopNavbar";
 import MobileNavbar from "./MobileNavbar";
 import { currentUser } from "@clerk/nextjs/server";
 import { syncUser } from "@/actions/user.action";
+import { BrainCircuit } from "lucide-react";
 
 async function Navbar() {
   const user = await currentUser();
@@ -13,9 +14,9 @@ async function Navbar() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center">
-            <Link href="/" className="text-xl font-bold text-primary font-mono tracking-wider">
-              BrainHive
-            </Link>
+            <Link href="/" className="text-xl font-bold text-primary font-mono tracking-wider ">
+             Brain<span className="text-red-600">Hive</span>         
+             </Link>
           </div>
 
           <DesktopNavbar />
